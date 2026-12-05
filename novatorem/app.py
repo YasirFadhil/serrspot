@@ -33,7 +33,7 @@ from .rendering.images import ImageLoader
 from .rendering.svg import render_card_svg, render_offline_svg
 
 FALLBACK_REDIRECT_URL = "https://github.com/novatorem/novatorem"
-LIVE_CACHE_CONTROL = "public, max-age=0, s-maxage=10, stale-while-revalidate=30"
+LIVE_CACHE_CONTROL = "no-cache, no-store, must-revalidate, max-age=0"
 
 UPSTREAM_HEALTH_URLS: dict[str, str] = {
     "spotify": "https://accounts.spotify.com",
